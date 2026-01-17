@@ -1,0 +1,32 @@
+.btn{
+    background-color: rgb(88 196 220);
+    color: white;
+    width: 180px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+
+}
+.primary {
+  background-color: #61dafb;
+  font-weight: bold;
+  font-size: 18px;
+  color: rgb(35 39 47);
+}
+.primary:hover{
+  background-color: transparent;
+  color: #61dafb;
+  border: 1px solid #61dafb;
+}
+.secondary {
+  background-color: transparent;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: 2px solid #5c5b5b6f;
+}
+.secondary:hover{
+  background-color: transparent;
+  color: #61dafb;
+  border: 1px solid #61dafb;
+}
