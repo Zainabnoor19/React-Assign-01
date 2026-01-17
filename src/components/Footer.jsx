@@ -1,5 +1,12 @@
 import React from 'react'
 import reactLogo from '../assets/react.svg'
+import { FaFacebook } from "react-icons/fa";
+import { RiTwitterXFill } from "react-icons/ri";
+import { FaBluesky } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa";
+
+
+
 import '../App.css'
 
 import Button from '../utils/button'
@@ -53,6 +60,12 @@ const Footer = () => {
             <p>React Native</p>
             <p>Privacy</p>
             <p>Terms</p>
+            <div style={{display:"flex",gap:"10px"}}>
+                <FaFacebook />
+                <RiTwitterXFill />
+                <FaBluesky />
+                <FaGithub />
+            </div>
         </div>
         </div>
     </div>
