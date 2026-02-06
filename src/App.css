@@ -106,3 +106,125 @@ p {
   font-size: 16px;
   margin-bottom: 10px;
 }
+
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* ===== Tablets ===== */
+@media (max-width: 992px) {
+
+  /* Header */
+  .header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .search-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 10px auto;
+  }
+
+  .search-box input {
+    width: 70%;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    margin-left: 0;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  /* Body Section */
+  .body {
+    margin-top: 60px;
+    padding: 0 15px;
+  }
+
+  /* Topics */
+  .topic-content {
+    flex-direction: column;
+  }
+
+  .topic-text,
+  .topic-code {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-end {
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .col-1,
+  .col-2 {
+    align-items: center;
+  }
+}
+
+
+/* ===== Mobile Screens ===== */
+@media (max-width: 600px) {
+
+  /* Header */
+  .header img.logo {
+    height: 40px;
+  }
+
+  .header p {
+    display: none;
+  }
+
+  .nav-links {
+    font-size: 16px;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Search bar full center */
+  .search-box input {
+    width: 90%;
+  }
+
+  /* Body Section */
+  h2 {
+    font-size: 32px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  .body-buttons {
+    flex-direction: column;
+  }
+
+  /* Topics */
+  .topics {
+    padding: 20px;
+  }
+
+  .topic-heading {
+    font-size: 24px;
+  }
+
+  /* Footer */
+  .footer-start img {
+    width: 200px;
+    height: auto;
+  }
+
+  .footer-end {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
